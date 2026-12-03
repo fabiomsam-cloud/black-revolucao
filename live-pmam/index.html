@@ -267,7 +267,8 @@ fbq('track', 'PageView');
     return o;
   }
   function falha(msg, campo){ erro.textContent = msg; erro.classList.add("mostra"); if (campo) campo.focus(); }
-  function seguir(){ location.href = "obrigado/"; }
+  // 03/12: ensino médio NÃO vai ao grupo — vai para a página da graduação em Segurança Pública (Focus)
+  function seguir(){ location.href = escolaridade === "medio" ? "/graduacao-seguranca-publica/?de=" + SLUG : "obrigado/"; }
 
   opcoes.forEach(function(o){
     o.addEventListener("click", function(){

@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#06080b">
+<title>Graduação em Segurança Pública · EAD · Faculdade Focus</title>
+<meta name="description" content="Curso Superior de Tecnologia em Segurança Pública, EAD, 4 semestres, pela Faculdade Focus no Polo Delta (Manaus). O primeiro passo para os concursos que pedem nível superior.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Graduação em Segurança Pública · EAD">
+<meta property="og:description" content="Curso Superior de Tecnologia em Segurança Pública, EAD, 4 semestres, Faculdade Focus · Polo Delta.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+:root{
+  --asfalto:#06080b; --placa:#11161d; --borda:#232b36;
+  --amarelo:#ffcc00; --ciano:#22c7d6; --azul:#0b3a8c;
+  --branco:#f4f6f8; --cinza:#9aa6b4; --texto2:#c9d2dc;
+  --display:"Bebas Neue","Barlow Condensed",Impact,sans-serif;
+  --cond:"Barlow Condensed","Barlow",sans-serif;
+  --texto:"Barlow",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0; background:var(--asfalto); color:var(--branco); font-family:var(--texto); font-size:17px; line-height:1.5; -webkit-font-smoothing:antialiased; overflow-x:hidden}
+body::before{content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
+  background:linear-gradient(112deg,transparent 0 18%,rgba(34,199,214,.08) 18% 26%,transparent 26%),
+             radial-gradient(120% 60% at 85% 0%,rgba(11,58,140,.35),transparent 60%),
+             radial-gradient(90% 60% at 0% 100%,rgba(255,204,0,.05),transparent 60%)}
+.faixa{position:relative; z-index:2; height:6px; background:linear-gradient(90deg,var(--azul) 0 34%,var(--amarelo) 34% 100%)}
+.pagina{position:relative; z-index:1; max-width:760px; margin:0 auto; padding:0 20px 40px; overflow-x:clip}
+
+.topo{position:relative; padding:22px 0 6px; min-height:190px}
+.topo .foto{position:absolute; right:-72px; top:0; height:196px; width:auto; z-index:0;
+  -webkit-mask-image:linear-gradient(90deg,transparent 2%,#000 46%),linear-gradient(0deg,transparent 0,#000 18%); -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(90deg,transparent 2%,#000 46%),linear-gradient(0deg,transparent 0,#000 18%); mask-composite:intersect}
+.selo{position:relative; z-index:1; font-family:var(--cond); font-weight:600; font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--ciano)}
+.topo h1{position:relative; z-index:1; margin:10px 0 0; font-family:var(--display); font-weight:400; font-size:42px; line-height:.92; max-width:7.2em}
+.topo h1 b{font-weight:400; color:var(--amarelo); display:block}
+.linha{display:block; width:70px; height:5px; background:var(--ciano); margin:14px 0 0; box-shadow:0 0 18px rgba(34,199,214,.55); position:relative; z-index:1}
+
+.abre{margin:10px 0 0; color:var(--texto2); font-size:18px}
+.abre b{color:#fff}
+
+.fatos{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:22px 0 0}
+.fato{background:linear-gradient(180deg,#121820,#0d1218); border:1px solid var(--borda); border-radius:6px; padding:14px 14px 12px}
+.fato .n{display:block; font-family:var(--display); font-size:34px; line-height:1; color:var(--amarelo)}
+.fato .r{display:block; margin-top:4px; font-family:var(--cond); font-weight:600; font-size:14px; letter-spacing:.08em; text-transform:uppercase; color:var(--cinza)}
+
+h2{margin:34px 0 12px; font-family:var(--cond); font-weight:700; font-size:27px; line-height:1.1}
+h2 small{display:block; font-family:var(--cond); font-weight:600; font-size:13px; letter-spacing:.16em; text-transform:uppercase; color:var(--ciano); margin-bottom:6px}
+
+.ingresso{display:grid; gap:10px}
+.via{display:flex; gap:14px; align-items:flex-start; background:#0a0e13; border:1.5px solid #27303c; border-radius:6px; padding:14px}
+.via .letra{flex:none; width:30px; height:30px; display:grid; place-items:center; border:1.5px solid #3a4553; border-radius:3px; font-family:var(--cond); font-weight:700; color:var(--amarelo)}
+.via b{display:block; font-size:18px}
+.via span{color:var(--texto2); font-size:16px}
+
+.materias{display:flex; flex-wrap:wrap; gap:8px; margin:0; padding:0; list-style:none}
+.materias li{background:#0a0e13; border:1px solid #2a3340; border-radius:999px; padding:7px 13px; font-size:15px; font-weight:600}
+
+details{margin-top:14px; border:1px solid var(--borda); border-radius:6px; background:#0b0f14}
+summary{cursor:pointer; padding:13px 14px; font-family:var(--cond); font-weight:700; font-size:18px; letter-spacing:.02em; list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+"; float:right; color:var(--amarelo); font-size:22px; line-height:1}
+details[open] summary::after{content:"–"}
+.sem{padding:0 14px 12px}
+.sem h3{margin:12px 0 6px; font-family:var(--cond); font-weight:700; font-size:14px; letter-spacing:.14em; text-transform:uppercase; color:var(--ciano)}
+.sem ul{margin:0; padding-left:18px; color:var(--texto2); font-size:15px}
+
+.cta{position:sticky; bottom:0; z-index:3; margin:30px -20px 0; padding:12px 20px calc(12px + env(safe-area-inset-bottom)); background:linear-gradient(180deg,rgba(6,8,11,0),rgba(6,8,11,.94) 30%)}
+.botao{display:flex; align-items:center; justify-content:center; gap:10px; width:100%; background:var(--amarelo); color:#0a0a0a; border-radius:4px; padding:17px 14px; text-decoration:none;
+  font-family:var(--display); font-size:25px; letter-spacing:.04em; line-height:1; box-shadow:0 10px 30px -10px rgba(255,204,0,.55)}
+.botao:active{transform:translateY(1px)}
+.botao:focus-visible{outline:3px solid var(--ciano); outline-offset:2px}
+.nota{margin:8px 0 0; text-align:center; color:var(--cinza); font-size:13px}
+
+.rodape{margin-top:26px; color:#6b7786; font-size:13px; line-height:1.55}
+.rodape b{color:#8d99a8; font-weight:600}
+
+@media (min-width:760px){
+  .topo{min-height:300px} .topo .foto{height:300px; right:0}
+  .topo h1{font-size:72px} .fatos{grid-template-columns:repeat(4,1fr)}
+  .cta{position:static; margin:30px 0 0; padding:0; background:none}
+}
+@media (max-width:359px){ .topo h1{font-size:42px} .botao{font-size:22px} }
+</style>
+</head>
+<body>
+<div class="faixa"></div>
+<div class="pagina">
+
+  <header class="topo">
+    <img class="foto" src="fabio.jpg" alt="Delegado Fábio Silva" width="600" height="628">
+    <div class="selo">Faculdade Focus · Polo Delta</div>
+    <h1>Graduação em <b>Segurança Pública</b></h1>
+    <span class="linha"></span>
+  </header>
+
+  <p class="abre">Os concursos da área policial que mais pagam, como <b>PRF, Polícia Civil e PM do Amazonas</b>, pedem curso superior. Se você ainda não tem faculdade, o primeiro passo é este: uma graduação EAD, de 2 anos, voltada para quem quer seguir carreira na segurança pública.</p>
+
+  <section class="fatos" aria-label="Resumo do curso">
+    <div class="fato"><span class="n">EAD</span><span class="r">Estuda de onde estiver</span></div>
+    <div class="fato"><span class="n">2 anos</span><span class="r">4 semestres</span></div>
+    <div class="fato"><span class="n">1.680 h</span><span class="r">Carga horária</span></div>
+    <div class="fato"><span class="n">Superior</span><span class="r">Curso Superior de Tecnologia</span></div>
+  </section>
+
+  <h2><small>Como entrar</small>Três formas de ingresso</h2>
+  <div class="ingresso">
+    <div class="via"><span class="letra">A</span><div><b>Vestibular</b><span>Você faz a prova da faculdade.</span></div></div>
+    <div class="via"><span class="letra">B</span><div><b>Nota do ENEM</b><span>Usa a sua pontuação do ENEM e entra sem fazer prova.</span></div></div>
+    <div class="via"><span class="letra">C</span><div><b>Segunda graduação</b><span>Se você já tem uma graduação, entra sem prova.</span></div></div>
+  </div>
+
+  <h2><small>O que você estuda</small>Matérias que conversam com o concurso</h2>
+  <ul class="materias">
+    <li>Introdução ao Direito</li><li>Direito Administrativo</li><li>Legislação do Setor Público</li>
+    <li>Ciência Criminal e Criminalística</li><li>Inteligência e Segurança Pública</li><li>Gestão de Conflitos</li>
+    <li>Análise e Gestão de Risco</li><li>Políticas Públicas</li>
+  </ul>
+
+  <details>
+    <summary>Ver a matriz completa (4 semestres)</summary>
+    <div class="sem">
+      <h3>1º semestre</h3>
+      <ul><li>Teorias da Administração</li><li>Matemática e Estatística</li><li>Contabilidade Gerencial</li><li>Tecnologia da Informação</li><li>Temas Sociais Contemporâneos</li><li>Projeto Interdisciplinar I</li><li>Atividade Extensionista I</li></ul>
+      <h3>2º semestre</h3>
+      <ul><li>Legislação do Setor Público</li><li>Políticas Públicas</li><li>Economia do Setor Público</li><li>Introdução à Gestão e Segurança Pública</li><li>Língua Brasileira de Sinais (Libras)</li><li>Projeto Interdisciplinar II</li><li>Atividade Extensionista II</li></ul>
+      <h3>3º semestre</h3>
+      <ul><li>Planejamento Urbano</li><li>Ciência Criminal e Criminalística</li><li>Inteligência e Segurança Pública</li><li>Planejamento e Gestão Estratégica na Segurança Pública</li><li>Gestão Financeira</li><li>Desenvolvimento Pessoal e Profissional</li><li>Gestão de Conflitos</li><li>Economia</li><li>Projeto Interdisciplinar III</li><li>Atividade Extensionista III</li></ul>
+      <h3>4º semestre</h3>
+      <ul><li>Tecnologias e Segurança Pública</li><li>Gestão da Informação e do Conhecimento na Segurança Pública</li><li>Análise e Gestão de Risco e Segurança Pública</li><li>Elaboração e Análise de Projetos Tecnológicos de Segurança</li><li>Direito Administrativo</li><li>Introdução ao Direito</li><li>Libras Avançado</li><li>Projeto Interdisciplinar IV</li><li>Atividade Extensionista IV</li></ul>
+    </div>
+  </details>
+
+  <div class="cta">
+    <a class="botao" id="inscrever" href="https://faculdadefocus-mm.jacad.com.br/graduacao/55/forma-ingresso?codigo=bb021739-5a41-49e0-933d-9087e9e59e58" rel="noopener">Quero fazer minha inscrição <span aria-hidden="true">→</span></a>
+    <p class="nota">A inscrição é feita direto no site da Faculdade Focus.</p>
+  </div>
+
+  <footer class="rodape">
+    <b>Curso Superior de Tecnologia em Segurança Pública</b>, da Faculdade Focus, polo Delta (Manaus/AM). Valores e datas de ingresso aparecem no site da faculdade, na hora da inscrição.<br>
+    <b>Sou Concurseiro e Vou Passar</b> · Delegado Fábio Silva.
+  </footer>
+</div>
+</body>
+</html>
