@@ -267,8 +267,9 @@ fbq('track', 'PageView');
     return o;
   }
   function falha(msg, campo){ erro.textContent = msg; erro.classList.add("mostra"); if (campo) campo.focus(); }
-  // 03/12: ensino médio NÃO vai ao grupo — vai para a página da graduação em Segurança Pública (Focus)
-  function seguir(){ location.href = escolaridade === "medio" ? "/graduacao-seguranca-publica/?de=" + SLUG : "obrigado/"; }
+  // 03/12: ensino médio NÃO vai ao grupo — vai para a página da graduação em Segurança Pública (Focus). Exceção: PM-AM (04/12), médio vai ao grupo
+  var MEDIO_GRUPO = false;
+  function seguir(){ location.href = (escolaridade === "medio" && !MEDIO_GRUPO) ? "/graduacao-seguranca-publica/?de=" + SLUG : "obrigado/"; }
 
   opcoes.forEach(function(o){
     o.addEventListener("click", function(){
