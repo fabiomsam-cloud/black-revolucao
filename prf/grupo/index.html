@@ -1,7 +1,7 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
 <title>Sou Concurseiro e Vou Passar · PRF</title>
-<!-- LINK FIXO DO YOUTUBE (prf-grupo) · gerado por YOUTUBE/painel/links.py em 10/12/2026 18:27 · destino: Página de captação do Grupo de Estudos - PRF (live-prf)
+<!-- LINK FIXO DO YOUTUBE (prf-grupo) · gerado por YOUTUBE/painel/links.py em 11/12/2026 10:55 · destino: Página de captação do Grupo de Estudos - PRF (live-prf)
      NÃO editar à mão. Trocar o destino = python3 links.py destino … (só por ordem do Fábio). -->
 <script>
 (function(){
@@ -17,7 +17,7 @@
   var k = "ytl:" + C.s + ":" + v + ":" + l, ja = false;
   try { ja = !!sessionStorage.getItem(k); sessionStorage.setItem(k, "1"); } catch (e) {}
   if (!ja) try {
-    var b = JSON.stringify({s: C.s, v: v, l: l});
+    var b = JSON.stringify({s: C.s, v: v, l: l, r: /youtube\.com|youtu\.be|com\.google\.android\.youtube/.test(document.referrer || "") ? "y" : ""});
     if (!(navigator.sendBeacon && navigator.sendBeacon(C.e, b))) fetch(C.e, {method: "POST", body: b, keepalive: true, mode: "no-cors"});
   } catch (e) {}
   location.replace(u.toString());
